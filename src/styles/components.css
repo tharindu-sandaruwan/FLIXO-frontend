@@ -1,0 +1,232 @@
+/* Button Styles */
+.btn {
+  @apply px-4 py-2 rounded-lg font-semibold transition-all duration-200;
+  @apply focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-gray-900;
+}
+
+.btn-primary {
+  @apply bg-yellow-500 text-gray-900 hover:bg-yellow-600;
+  @apply focus:ring-yellow-500;
+}
+
+.btn-secondary {
+  @apply bg-gray-700 text-white hover:bg-gray-600;
+  @apply focus:ring-gray-500;
+}
+
+.btn-danger {
+  @apply bg-red-500 text-white hover:bg-red-600;
+  @apply focus:ring-red-500;
+}
+
+.btn-icon {
+  @apply p-2 rounded-full transition-all duration-200;
+  @apply focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-gray-800;
+}
+
+/* Input Styles */
+.input {
+  @apply w-full bg-gray-700 text-white px-4 py-2 rounded-lg;
+  @apply border border-gray-600;
+  @apply placeholder-gray-400;
+  @apply focus:outline-none focus:border-yellow-500 focus:ring-1 focus:ring-yellow-500;
+  @apply transition-colors duration-200;
+}
+
+.input-search {
+  @apply bg-gray-800 text-white px-4 py-2 pl-10 rounded-lg;
+  @apply border border-gray-700;
+  @apply placeholder-gray-400;
+  @apply focus:outline-none focus:border-yellow-500 focus:ring-1 focus:ring-yellow-500;
+  @apply transition-colors duration-200;
+}
+
+/* Card Styles */
+.card {
+  @apply bg-gray-800 rounded-lg overflow-hidden;
+  @apply shadow-lg hover:shadow-xl;
+  @apply transition-shadow duration-300;
+}
+
+.card-image {
+  @apply w-full h-64 object-cover;
+}
+
+.card-placeholder {
+  @apply w-full h-64 bg-gray-700 flex items-center justify-center;
+}
+
+.card-content {
+  @apply p-4;
+}
+
+.card-title {
+  @apply text-white font-semibold text-lg mb-2 truncate;
+}
+
+.card-detail {
+  @apply flex items-center text-sm text-gray-400;
+}
+
+.card-detail-label {
+  @apply font-medium text-gray-300;
+}
+
+.card-detail-value {
+  @apply ml-2;
+}
+
+/* Navbar Styles */
+.navbar {
+  @apply bg-gray-900 border-b border-gray-800 px-6 py-4;
+}
+
+.navbar-container {
+  @apply flex items-center justify-between;
+}
+
+.navbar-logo {
+  @apply text-2xl font-bold text-white;
+}
+
+.navbar-logo-accent {
+  @apply text-yellow-500;
+}
+
+.navbar-tabs {
+  @apply flex items-center space-x-2;
+}
+
+.navbar-tab {
+  @apply flex items-center space-x-2 px-4 py-2 rounded-lg;
+  @apply transition-colors duration-200;
+  @apply focus:outline-none focus:ring-2 focus:ring-yellow-500 focus:ring-offset-2 focus:ring-offset-gray-900;
+}
+
+.navbar-tab-active {
+  @apply bg-yellow-500 text-gray-900;
+}
+
+.navbar-tab-inactive {
+  @apply bg-gray-800 text-gray-300 hover:bg-gray-700;
+}
+
+.navbar-actions {
+  @apply flex items-center space-x-4;
+}
+
+/* Modal Styles */
+.modal-overlay {
+  @apply fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-4;
+  @apply backdrop-blur-sm;
+}
+
+.modal-container {
+  @apply bg-gray-800 rounded-lg max-w-2xl w-full max-h-[90vh] overflow-y-auto;
+  @apply shadow-2xl;
+}
+
+.modal-header {
+  @apply flex justify-between items-center mb-6;
+}
+
+.modal-title {
+  @apply text-2xl font-bold text-white;
+}
+
+.modal-close {
+  @apply text-gray-400 hover:text-white transition-colors duration-200;
+  @apply focus:outline-none focus:ring-2 focus:ring-yellow-500 focus:ring-offset-2 focus:ring-offset-gray-800 rounded;
+}
+
+.modal-form {
+  @apply space-y-4;
+}
+
+.modal-form-group {
+  @apply space-y-2;
+}
+
+.modal-label {
+  @apply block text-sm font-medium text-gray-300;
+}
+
+.modal-form-grid {
+  @apply grid grid-cols-2 gap-4;
+}
+
+.modal-actions {
+  @apply flex justify-end space-x-4 pt-4;
+}
+
+/* Image Preview */
+.image-preview {
+  @apply w-24 h-32 rounded-lg overflow-hidden border border-gray-600;
+}
+
+.image-preview img {
+  @apply w-full h-full object-cover;
+}
+
+/* File Input */
+.file-input {
+  @apply w-full bg-gray-700 text-white px-4 py-2 rounded-lg;
+  @apply border border-gray-600;
+  @apply focus:outline-none focus:border-yellow-500 focus:ring-1 focus:ring-yellow-500;
+  @apply transition-colors duration-200;
+  @apply file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0;
+  @apply file:text-sm file:font-semibold file:bg-yellow-500 file:text-gray-900;
+  @apply hover:file:bg-yellow-600 file:transition-colors file:duration-200;
+}
+
+/* Action Buttons Overlay */
+.action-overlay {
+  @apply absolute top-2 right-2 flex space-x-2;
+  @apply opacity-0 group-hover:opacity-100;
+  @apply transition-opacity duration-200;
+}
+
+/* Empty State */
+.empty-state {
+  @apply text-center py-16;
+}
+
+.empty-state-text {
+  @apply text-gray-400 text-lg;
+}
+
+/* Loading State */
+.loading-state {
+  @apply flex justify-center items-center h-64;
+}
+
+.loading-text {
+  @apply text-yellow-500 text-xl;
+}
+
+/* Error State */
+.error-state {
+  @apply bg-red-900/50 border border-red-500 text-red-200 px-4 py-3 rounded-lg;
+}
+
+/* Grid Layout */
+.movie-grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6;
+}
+
+/* Icon Styles */
+.icon {
+  @apply w-5 h-5;
+}
+
+.icon-sm {
+  @apply w-4 h-4;
+}
+
+.icon-lg {
+  @apply w-6 h-6;
+}
+
+.icon-xl {
+  @apply w-16 h-16;
+}
